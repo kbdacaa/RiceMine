@@ -1,0 +1,3052 @@
+{
+  "summary": {
+    "n": 20,
+    "verified": 18,
+    "types": {
+      "Molecular_Biology": 3,
+      "Agronomy": 9,
+      "QTL_Genetics": 7,
+      "Physiology": 1
+    }
+  },
+  "results": [
+    {
+      "paper": "Overexpression of OsMYB1R1-VP64 fusion protein increases grain yield in rice by delaying flowering time",
+      "file": "10.1002_1873-3468.12374.xml",
+      "word_count": 5429,
+      "paper_type": "Molecular_Biology",
+      "type_scores": {
+        "Physiology": 0.9209799226376865,
+        "QTL_Genetics": 0.5525879535826118,
+        "Molecular_Biology": 20.998342236139255,
+        "Agronomy": 6.81525142751888
+      },
+      "fields": {
+        "varieties": [
+          "Nipponbare",
+          "aus",
+          "indica",
+          "japonica"
+        ],
+        "stresses": [
+          "cold",
+          "heat",
+          "salt"
+        ],
+        "phenotypes": [
+          "1000-grain weight",
+          "cat",
+          "grain yield",
+          "heading date",
+          "k+",
+          "na+",
+          "panicle number",
+          "plant height",
+          "seed set",
+          "shoot"
+        ],
+        "temperatures": [
+          {
+            "value": 30,
+            "context": "), or in controlled-growth chambers under CLD (14h light at 30°C/10 h darkness at 25°C) and CSD (10h light at 30°C/14 h "
+          },
+          {
+            "value": 25,
+            "context": "owth chambers under CLD (14h light at 30°C/10 h darkness at 25°C) and CSD (10h light at 30°C/14 h darkness at 25°C), rel"
+          },
+          {
+            "value": 30,
+            "context": "light at 30°C/10 h darkness at 25°C) and CSD (10h light at 30°C/14 h darkness at 25°C), relative humidity of ～70% and li"
+          },
+          {
+            "value": 25,
+            "context": "rkness at 25°C) and CSD (10h light at 30°C/14 h darkness at 25°C), relative humidity of ～70% and light intensity of ～800"
+          },
+          {
+            "value": 45,
+            "context": "e weight of all grains measured after harvest and drying at 45°C for 5 days. Panicle characteristics were based on the l"
+          },
+          {
+            "value": 30,
+            "context": "2'E), or in controlled-growth chambers under CLD (14h light at 30°C/10 h darkness at 25°C) and CSD (10h light at 30°C/14"
+          },
+          {
+            "value": 25,
+            "context": "-growth chambers under CLD (14h light at 30°C/10 h darkness at 25°C) and CSD (10h light at 30°C/14 h darkness at 25°C), "
+          },
+          {
+            "value": 30,
+            "context": "14h light at 30°C/10 h darkness at 25°C) and CSD (10h light at 30°C/14 h darkness at 25°C), relative humidity of ～70% an"
+          },
+          {
+            "value": 25,
+            "context": "darkness at 25°C) and CSD (10h light at 30°C/14 h darkness at 25°C), relative humidity of ～70% and light intensity of ～8"
+          },
+          {
+            "value": 45,
+            "context": "the weight of all grains measured after harvest and drying at 45°C for 5 days. Panicle characteristics were based on the"
+          }
+        ]
+      },
+      "gate_results": {
+        "gate1_naming": {
+          "pass": true,
+          "found": [
+            "aus",
+            "indica",
+            "japonica",
+            "nipponbare"
+          ],
+          "matched": [
+            "aus",
+            "indica",
+            "japonica",
+            "nipponbare"
+          ],
+          "unmatched": []
+        },
+        "gate2_value": {
+          "pass": true,
+          "paper_type": "Molecular_Biology",
+          "valid_temps": [
+            25,
+            30,
+            45
+          ],
+          "invalid_temps": [],
+          "skipped": 0,
+          "criterion": ">=1 valid temperature for paper type: Molecular_Biology"
+        },
+        "gate3_completeness": {
+          "pass": true,
+          "required_for_type": [
+            "varieties"
+          ],
+          "present_fields": [
+            "varieties"
+          ],
+          "missing_fields": [],
+          "criterion": "Required fields for Molecular_Biology: ['varieties']"
+        }
+      },
+      "verdict": "VERIFIED",
+      "passed_gates": 3
+    },
+    {
+      "paper": "Chair&apos;s introduction",
+      "file": "10.1002_9780470515778.xml",
+      "word_count": 93017,
+      "paper_type": "Molecular_Biology",
+      "type_scores": {
+        "Physiology": 0.5912897642366449,
+        "QTL_Genetics": 0.7848027779868196,
+        "Molecular_Biology": 4.7518195598654005,
+        "Agronomy": 2.859692314308137
+      },
+      "fields": {
+        "varieties": [
+          "Aus",
+          "Azucena",
+          "Basmati",
+          "IR64",
+          "Indica",
+          "Japonica",
+          "Kasalath",
+          "Nipponbare",
+          "aus",
+          "indica",
+          "japonica"
+        ],
+        "stresses": [
+          "cold",
+          "drought",
+          "heat",
+          "salt",
+          "submergence"
+        ],
+        "phenotypes": [
+          "biomass",
+          "cat",
+          "catalase",
+          "chlorophyll",
+          "dry weight",
+          "fresh weight",
+          "grain yield",
+          "k+",
+          "na+",
+          "peroxidase",
+          "pod",
+          "proline",
+          "shoot",
+          "sod",
+          "superoxide dismutase",
+          "survival rate"
+        ],
+        "fold_change_range": [
+          0.0,
+          1000.0
+        ],
+        "temperatures": [
+          {
+            "value": 32,
+            "context": "e for photosynthesis by the transgenic plants from 26 to 28-32°C (U. Ranade &amp; M. S. B. Ku, unpublished data), presum"
+          },
+          {
+            "value": 30,
+            "context": "f Rubisco is the same between the two plants (about 12pM at 30°C). However, the V , , of Rubisco is two times higher in "
+          },
+          {
+            "value": 30,
+            "context": ") of Rubisco is the same between the two plants (about 12pM at 30°C). However, the V , , of Rubisco is two times higher "
+          }
+        ]
+      },
+      "gate_results": {
+        "gate1_naming": {
+          "pass": true,
+          "found": [
+            "aus",
+            "azucena",
+            "basmati",
+            "indica",
+            "ir64",
+            "japonica",
+            "kasalath",
+            "nipponbare"
+          ],
+          "matched": [
+            "aus",
+            "azucena",
+            "basmati",
+            "indica",
+            "ir64",
+            "japonica",
+            "kasalath",
+            "nipponbare"
+          ],
+          "unmatched": []
+        },
+        "gate2_value": {
+          "pass": true,
+          "paper_type": "Molecular_Biology",
+          "valid_temps": [
+            30,
+            32
+          ],
+          "invalid_temps": [],
+          "skipped": 0,
+          "criterion": ">=1 valid temperature for paper type: Molecular_Biology"
+        },
+        "gate3_completeness": {
+          "pass": true,
+          "required_for_type": [
+            "varieties"
+          ],
+          "present_fields": [
+            "varieties"
+          ],
+          "missing_fields": [],
+          "criterion": "Required fields for Molecular_Biology: ['varieties']"
+        }
+      },
+      "verdict": "VERIFIED",
+      "passed_gates": 3
+    },
+    {
+      "paper": "Rice Breeding in Latin America",
+      "file": "10.1002_9781118916865.ch05.xml",
+      "word_count": 34557,
+      "paper_type": "Agronomy",
+      "type_scores": {
+        "Physiology": 1.0996324912463467,
+        "QTL_Genetics": 4.601093844951819,
+        "Molecular_Biology": 0.11575078855224702,
+        "Agronomy": 10.157131695459675
+      },
+      "fields": {
+        "varieties": [
+          "IR64",
+          "Indica",
+          "Japonica",
+          "Koshihikari",
+          "Nipponbare",
+          "aus",
+          "indica",
+          "japonica"
+        ],
+        "stresses": [
+          "cold",
+          "drought",
+          "heat",
+          "salt",
+          "submergence"
+        ],
+        "phenotypes": [
+          "biomass",
+          "cat",
+          "grain yield",
+          "k+",
+          "na+",
+          "plant height",
+          "pod",
+          "relative water",
+          "root length",
+          "sod"
+        ],
+        "yield_range": [
+          0.83,
+          1950.0
+        ],
+        "field_locations": [
+          "Africa",
+          "Agricultural Research",
+          "America",
+          "American",
+          "American Fund",
+          "Anais",
+          "Argentina",
+          "Argentina  Rice",
+          "Asia",
+          "Bernardo"
+        ],
+        "temperatures": [
+          {
+            "value": 14,
+            "context": "pplied by lowering the air temperature in a cool chamber to 14°C. At seedling stage, 21 days after sowing, the seedlings"
+          },
+          {
+            "value": 5,
+            "context": "g stage, 21 days after sowing, the seedlings are exposed to 5°C for 32 h, and damage is evaluated using a visual scale 7"
+          },
+          {
+            "value": 5,
+            "context": "the main tiller at 25% of panicle exsertion and exposed to 5°C for 24 h. The labeled panicle is harvested and filled gra"
+          },
+          {
+            "value": 2,
+            "context": "and maximum temperatures for this period being 13.9 and 26.2°C, respectively. About 95% of the rice produced is exported"
+          }
+        ]
+      },
+      "gate_results": {
+        "gate1_naming": {
+          "pass": true,
+          "found": [
+            "aus",
+            "indica",
+            "ir64",
+            "japonica",
+            "koshihikari",
+            "nipponbare"
+          ],
+          "matched": [
+            "aus",
+            "indica",
+            "ir64",
+            "japonica",
+            "koshihikari",
+            "nipponbare"
+          ],
+          "unmatched": []
+        },
+        "gate2_value": {
+          "pass": true,
+          "paper_type": "Agronomy",
+          "valid_temps": [
+            2,
+            5,
+            14
+          ],
+          "invalid_temps": [],
+          "skipped": 0,
+          "criterion": ">=1 valid temperature for paper type: Agronomy"
+        },
+        "gate3_completeness": {
+          "pass": true,
+          "required_for_type": [
+            "varieties"
+          ],
+          "present_fields": [
+            "varieties"
+          ],
+          "missing_fields": [],
+          "criterion": "Required fields for Agronomy: ['varieties']"
+        }
+      },
+      "verdict": "VERIFIED",
+      "passed_gates": 3
+    },
+    {
+      "paper": "Climatic constraints to yield and yield components of temperate japonica rice",
+      "file": "10.1002_agj2.20689.xml",
+      "word_count": 5024,
+      "paper_type": "Agronomy",
+      "type_scores": {
+        "Physiology": 0.3980891719745223,
+        "QTL_Genetics": 3.3837579617834397,
+        "Molecular_Biology": 0.0,
+        "Agronomy": 14.530254777070065
+      },
+      "fields": {
+        "varieties": [
+          "Indica",
+          "aus",
+          "dongjin",
+          "indica",
+          "japonica"
+        ],
+        "stresses": [
+          "cold",
+          "heat"
+        ],
+        "phenotypes": [
+          "1000-grain weight",
+          "cat",
+          "chlorophyll",
+          "grain yield",
+          "heading date",
+          "k+",
+          "na+",
+          "panicle number",
+          "spikelet fertility"
+        ],
+        "yield_range": [
+          3.93,
+          57.0
+        ],
+        "field_locations": [
+          "Agronomy",
+          "Asia",
+          "California",
+          "China",
+          "Figure",
+          "Filling Stage",
+          "Korean",
+          "Plant Science",
+          "South Korea",
+          "Table"
+        ],
+        "temperatures": [
+          {
+            "value": 2,
+            "context": "Rice grain yield and component responses to near 2°C of warming  \t\t  \t\t\t  F  Shah   \t\t  \t\t  \t\t\t  L  Nie"
+          },
+          {
+            "value": 7,
+            "context": "mean surface temperature is projected to increase by 1.0-3.7 ℃ by the end of the 21st century  (IPCC, 2013) .  Unfortuna"
+          },
+          {
+            "value": 1,
+            "context": "ent, global rice yield is projected to decrease by 3.2% per 1 ℃ increase in global mean temperature using different anal"
+          },
+          {
+            "value": 15,
+            "context": "production was reported to be a low temperature [ca., ≤ 13-15 ℃ for the vegetative stage and ≤ 17 ℃ for the reproductive"
+          },
+          {
+            "value": 17,
+            "context": "temperature [ca., ≤ 13-15 ℃ for the vegetative stage and ≤ 17 ℃ for the reproductive stage (RDA, 2019)], which causes hi"
+          },
+          {
+            "value": 5,
+            "context": "hich average minimum temperature from July to September (17.5 ℃) was 2 ℃ lower than that of the average year  (19.6 ℃, 1"
+          },
+          {
+            "value": 2,
+            "context": "age minimum temperature from July to September (17.5 ℃) was 2 ℃ lower than that of the average year  (19.6 ℃, 1981-2010)"
+          },
+          {
+            "value": 6,
+            "context": "r (17.5 ℃) was 2 ℃ lower than that of the average year  (19.6 ℃, 1981-2010) . However, global warming is reported to red"
+          },
+          {
+            "value": 10,
+            "context": "mperatures for the day, and T base is a base temperature of 10 ℃  (Caton et al., 1998;  Graf et al.,1990) . When GDD was"
+          },
+          {
+            "value": 3,
+            "context": "mean temperature averaged across the growing season was 24.3 ℃, which is within the optimum temperature for rice product"
+          },
+          {
+            "value": 30,
+            "context": "h is within the optimum temperature for rice production [22-30 ℃ for indica  (Baker &amp; Allen, 1993;  Krishnan et al.,"
+          },
+          {
+            "value": 26,
+            "context": "a  (Baker &amp; Allen, 1993;  Krishnan et al., 2011)  and ≤ 26 ℃ for Korean temperate japonica cultivar  (Lee et al., 20"
+          },
+          {
+            "value": 1,
+            "context": "mean temperature averaged across the ripening stage was 23.1 ℃, which is around the upper limit of the optimum temperatu"
+          },
+          {
+            "value": 23,
+            "context": "he optimum temperature for ripening in Korean cultivars, 21-23 ℃  (Lee et al., 2011) . In some trials, the daily maximum"
+          },
+          {
+            "value": 35,
+            "context": "eeded the threshold temperature for heat-induced sterility, 35 ℃  (Kim et al., 1996;  Wassmann et al., 2009;  Yoshida, 1"
+          },
+          {
+            "value": 70,
+            "context": "used by the increase in GDD during the ripening stage over 470 ℃d (Figure  1c ). This adverse effect was primarily assoc"
+          },
+          {
+            "value": 35,
+            "context": "by high temperature (i.e., daily maximum temperature above 35 ℃ during the reproductive stage and daily mean temperature"
+          },
+          {
+            "value": 23,
+            "context": "ing the reproductive stage and daily mean temperature above 23 ℃ during the ripening stage) was primarily associated wit"
+          },
+          {
+            "value": 70,
+            "context": "duced by the increased GDD during the ripening stage above 470 ℃d, which is equivalent to a daily mean temperature of 23"
+          },
+          {
+            "value": 4,
+            "context": "0 ℃d, which is equivalent to a daily mean temperature of 23.4 ℃ (Figure  1c ). This temperature is around the upper limi"
+          },
+          {
+            "value": 23,
+            "context": "emperature for grain filling of temperate japonica rice, 21-23 ℃ in the average temperature during 40 days after heading"
+          },
+          {
+            "value": 35,
+            "context": "eeded the threshold temperature for heat-induced sterility [35 ℃  (Kim et al., 1996;  Wassmann et al., 2009;  Yoshida, 1"
+          },
+          {
+            "value": 30,
+            "context": "n temperatures averaged over the growing season were around 30 ℃, which are much higher than the highest temperature in "
+          },
+          {
+            "value": 6,
+            "context": "uch higher than the highest temperature in our data-set, 26.6 ℃. This trade-off (i.e., negative correlation between the "
+          },
+          {
+            "value": 27,
+            "context": "e conditions, while under high-temperature conditions above 27 ℃, solar radiation This article is protected by copyright"
+          },
+          {
+            "value": 8,
+            "context": "ature averaged across the reproductive stage ranged from 26.8 ℃ to 30.6 ℃. This result indicates that the interaction be"
+          },
+          {
+            "value": 6,
+            "context": "aged across the reproductive stage ranged from 26.8 ℃ to 30.6 ℃. This result indicates that the interaction between high"
+          }
+        ]
+      },
+      "gate_results": {
+        "gate1_naming": {
+          "pass": true,
+          "found": [
+            "aus",
+            "dongjin",
+            "indica",
+            "japonica"
+          ],
+          "matched": [
+            "aus",
+            "dongjin",
+            "indica",
+            "japonica"
+          ],
+          "unmatched": []
+        },
+        "gate2_value": {
+          "pass": true,
+          "paper_type": "Agronomy",
+          "valid_temps": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            15,
+            17,
+            23,
+            26,
+            27,
+            30,
+            35
+          ],
+          "invalid_temps": [
+            {
+              "value": 70,
+              "ctx": "used by the increase in GDD during the ripening stage over 4"
+            },
+            {
+              "value": 70,
+              "ctx": "duced by the increased GDD during the ripening stage above 4"
+            }
+          ],
+          "skipped": 0,
+          "criterion": ">=1 valid temperature for paper type: Agronomy"
+        },
+        "gate3_completeness": {
+          "pass": true,
+          "required_for_type": [
+            "varieties"
+          ],
+          "present_fields": [
+            "varieties"
+          ],
+          "missing_fields": [],
+          "criterion": "Required fields for Agronomy: ['varieties']"
+        }
+      },
+      "verdict": "VERIFIED",
+      "passed_gates": 3
+    },
+    {
+      "paper": "TITLE IN SENTENCE CAPS Seed Coating by Biofertilizer Containing Spores of Bacillus pumilus TUAT1 strain Enhanced Initial",
+      "file": "10.1002_agj2.20747.xml",
+      "word_count": 6470,
+      "paper_type": "Agronomy",
+      "type_scores": {
+        "Physiology": 0.1545595054095827,
+        "QTL_Genetics": 1.2364760432766615,
+        "Molecular_Biology": 0.0,
+        "Agronomy": 8.191653786707883
+      },
+      "fields": {
+        "varieties": [
+          "Aus",
+          "Koshihikari",
+          "aus",
+          "indica"
+        ],
+        "stresses": [
+          "salt"
+        ],
+        "phenotypes": [
+          "biomass",
+          "cat",
+          "fresh weight",
+          "grain yield",
+          "k+",
+          "na+",
+          "shoot"
+        ],
+        "field_locations": [
+          "Applied Microbiology",
+          "Direct Seeding",
+          "Figure",
+          "Figures",
+          "Fukushima",
+          "Fukushima Prefecture",
+          "Genetics",
+          "Hostile Agroecological",
+          "Japan",
+          "Kanto"
+        ],
+        "temperatures": [
+          {
+            "value": 28,
+            "context": "were soused in reverse osmosis (RO) water and incubated at 28°C for one day in order to hasten germination before the co"
+          },
+          {
+            "value": 2,
+            "context": "h dark photoperiod and maintained at a temperature of 28 ± 2°C.  Water content in the plant boxes was maintained at 200%"
+          },
+          {
+            "value": 20,
+            "context": "n included the following two processes: water absorption at 20°C and hastening germination at 28°C. To examine the best "
+          },
+          {
+            "value": 28,
+            "context": "sses: water absorption at 20°C and hastening germination at 28°C. To examine the best incubation treatments for coating,"
+          },
+          {
+            "value": 28,
+            "context": "on were used as the control; B) the seeds were incubated at 28°C for one day only; C) the seeds were incubated at 20°C f"
+          },
+          {
+            "value": 20,
+            "context": "ed at 28°C for one day only; C) the seeds were incubated at 20°C for three days; D) the seeds were incubated at 20°C for"
+          },
+          {
+            "value": 20,
+            "context": "ated at 20°C for three days; D) the seeds were incubated at 20°C for three days followed by incubation at 28°C for one d"
+          },
+          {
+            "value": 28,
+            "context": "incubated at 20°C for three days followed by incubation at 28°C for one day; E) the seeds were incubated at 20°C for fiv"
+          },
+          {
+            "value": 20,
+            "context": "ubation at 28°C for one day; E) the seeds were incubated at 20°C for five days; and F) the seeds were incubated at 20°C "
+          },
+          {
+            "value": 20,
+            "context": "d at 20°C for five days; and F) the seeds were incubated at 20°C for five days followed by incubation at 28°C for one da"
+          },
+          {
+            "value": 28,
+            "context": "e incubated at 20°C for five days followed by incubation at 28°C for one day (Table  1 ). Each treatment was replicated "
+          },
+          {
+            "value": 28,
+            "context": "atuses (Table  1 , Figure  4 ). When the seeds incubated at 28°C for one day, most of the seeds did not germinate, altho"
+          },
+          {
+            "value": 20,
+            "context": "and swelled up a bit (Figure  4b ). The seeds incubated at 20°C for three days, the germination rate was 55% (Figure  4c"
+          },
+          {
+            "value": 20,
+            "context": "ely 2-7 mm in length. Figure  4f  shows a seed incubated at 20°C for five days + 28°C for a day when considerable growth"
+          },
+          {
+            "value": 28,
+            "context": "Figure  4f  shows a seed incubated at 20°C for five days + 28°C for a day when considerable growth of the sprouts was ob"
+          },
+          {
+            "value": 20,
+            "context": "The most effective condition was found to be incubating at 20°C for three days without hastening germination at 28°C for"
+          },
+          {
+            "value": 28,
+            "context": "ing at 20°C for three days without hastening germination at 28°C for 1 day (HG), as shown in Figure  5c , as all growth "
+          },
+          {
+            "value": 20,
+            "context": "among all conditions. On the other hand, when incubated at 20°C for three days and for 5 days with HG (Figures 5d, 5e an"
+          },
+          {
+            "value": 20,
+            "context": "s compared to non-incubation without HG (-HG). Incubated at 20°C for three days without HG (Figure  6c ) significantly i"
+          },
+          {
+            "value": 28,
+            "context": "ply biofertilizer for direct sowing, the seeds incubated at 28°C for 1 day for hastening germination should be used for "
+          },
+          {
+            "value": 28,
+            "context": "lant growth promotion in this study. Incubation of seeds at 28°C for one day before coating was the best pretreatment fo"
+          },
+          {
+            "value": 28,
+            "context": "The seeds without pretreatment, (b) The seeds incubated at 28°C for one day, (c) Incubated at 20°C for three days, (d) I"
+          },
+          {
+            "value": 20,
+            "context": ") The seeds incubated at 28°C for one day, (c) Incubated at 20°C for three days, (d) Incubated at 20°C for three days an"
+          },
+          {
+            "value": 20,
+            "context": "day, (c) Incubated at 20°C for three days, (d) Incubated at 20°C for three days and then at 28°C for one day, (e) Incuba"
+          },
+          {
+            "value": 28,
+            "context": "hree days, (d) Incubated at 20°C for three days and then at 28°C for one day, (e) Incubated at 20°C for five days, and ("
+          },
+          {
+            "value": 20,
+            "context": "r three days and then at 28°C for one day, (e) Incubated at 20°C for five days, and (f) Incubated at 20°C for five days "
+          },
+          {
+            "value": 20,
+            "context": ", (e) Incubated at 20°C for five days, and (f) Incubated at 20°C for five days and then at 28°C for 1 day. Each white sc"
+          },
+          {
+            "value": 28,
+            "context": "e days, and (f) Incubated at 20°C for five days and then at 28°C for 1 day. Each white scale bar in the pictures indicat"
+          },
+          {
+            "value": 28,
+            "context": "ubated. HG is the abbreviation for hastening germination at 28°C for 1 day. (a) Seeds without pretreatment, (b) Seeds in"
+          },
+          {
+            "value": 28,
+            "context": "day. (a) Seeds without pretreatment, (b) Seeds incubated at 28°C for one day (+HG), (c) Seeds incubated at 20°C for thre"
+          },
+          {
+            "value": 20,
+            "context": "incubated at 28°C for one day (+HG), (c) Seeds incubated at 20°C for three days, (d) Seeds incubated at 20°C for three d"
+          },
+          {
+            "value": 20,
+            "context": "ds incubated at 20°C for three days, (d) Seeds incubated at 20°C for three days and then moved to 28°C for 1 day (+HG), "
+          },
+          {
+            "value": 28,
+            "context": "d) Seeds incubated at 20°C for three days and then moved to 28°C for 1 day (+HG), (e) Seeds incubated at 20°C for 5 days"
+          },
+          {
+            "value": 20,
+            "context": "then moved to 28°C for 1 day (+HG), (e) Seeds incubated at 20°C for 5 days, and (f) Seeds incubated at 20°C for 5 days a"
+          },
+          {
+            "value": 20,
+            "context": "ds incubated at 20°C for 5 days, and (f) Seeds incubated at 20°C for 5 days and then moved to 28°C for 1 day (+HG). Data"
+          },
+          {
+            "value": 28,
+            "context": "nd (f) Seeds incubated at 20°C for 5 days and then moved to 28°C for 1 day (+HG). Data are presented as mean ± SE (n = 9"
+          },
+          {
+            "value": 28,
+            "context": "reviation for hastening germination by keeping the seeds at 28°C for 1 day. (a) Seeds without pretreatment, (b) Seeds in"
+          },
+          {
+            "value": 28,
+            "context": "day. (a) Seeds without pretreatment, (b) Seeds incubated at 28°C for one day (+HG), (c) Seeds incubated at 20°C for thre"
+          },
+          {
+            "value": 20,
+            "context": "incubated at 28°C for one day (+HG), (c) Seeds incubated at 20°C for three days, (d) Seeds incubated at 20°C for three d"
+          },
+          {
+            "value": 20,
+            "context": "ds incubated at 20°C for three days, (d) Seeds incubated at 20°C for three days and then moved to 28°C for one day (+HG)"
+          },
+          {
+            "value": 28,
+            "context": "d) Seeds incubated at 20°C for three days and then moved to 28°C for one day (+HG), (e) Seeds incubated at 20°C for five"
+          },
+          {
+            "value": 20,
+            "context": "hen moved to 28°C for one day (+HG), (e) Seeds incubated at 20°C for five days, and (f) Seeds incubated at 20°C for five"
+          },
+          {
+            "value": 20,
+            "context": "incubated at 20°C for five days, and (f) Seeds incubated at 20°C for five days and then moved to 28°C for one day (+HG)."
+          },
+          {
+            "value": 28,
+            "context": "(f) Seeds incubated at 20°C for five days and then moved to 28°C for one day (+HG). Data are presented as mean ± SE (n ="
+          },
+          {
+            "value": 28,
+            "context": "eds were soused in reverse osmosis (RO) water and incubated at 28°C for one day in order to hasten germination before th"
+          },
+          {
+            "value": 20,
+            "context": "tion included the following two processes: water absorption at 20°C and hastening germination at 28°C. To examine the be"
+          },
+          {
+            "value": 28,
+            "context": "ocesses: water absorption at 20°C and hastening germination at 28°C. To examine the best incubation treatments for coati"
+          },
+          {
+            "value": 28,
+            "context": "ation were used as the control; B) the seeds were incubated at 28°C for one day only; C) the seeds were incubated at 20°"
+          },
+          {
+            "value": 20,
+            "context": "bated at 28°C for one day only; C) the seeds were incubated at 20°C for three days; D) the seeds were incubated at 20°C "
+          },
+          {
+            "value": 20,
+            "context": "cubated at 20°C for three days; D) the seeds were incubated at 20°C for three days followed by incubation at 28°C for on"
+          },
+          {
+            "value": 28,
+            "context": "ere incubated at 20°C for three days followed by incubation at 28°C for one day; E) the seeds were incubated at 20°C for"
+          },
+          {
+            "value": 20,
+            "context": "incubation at 28°C for one day; E) the seeds were incubated at 20°C for five days; and F) the seeds were incubated at 20"
+          },
+          {
+            "value": 20,
+            "context": "ated at 20°C for five days; and F) the seeds were incubated at 20°C for five days followed by incubation at 28°C for one"
+          },
+          {
+            "value": 28,
+            "context": "were incubated at 20°C for five days followed by incubation at 28°C for one day (Table  1 ). Each treatment was replicat"
+          },
+          {
+            "value": 28,
+            "context": "statuses (Table  1 , Figure  4 ). When the seeds incubated at 28°C for one day, most of the seeds did not germinate, alt"
+          },
+          {
+            "value": 20,
+            "context": "ter and swelled up a bit (Figure  4b ). The seeds incubated at 20°C for three days, the germination rate was 55% (Figure"
+          },
+          {
+            "value": 20,
+            "context": "mately 2-7 mm in length. Figure  4f  shows a seed incubated at 20°C for five days + 28°C for a day when considerable gro"
+          },
+          {
+            "value": 20,
+            "context": "5 . The most effective condition was found to be incubating at 20°C for three days without hastening germination at 28°C"
+          },
+          {
+            "value": 28,
+            "context": "bating at 20°C for three days without hastening germination at 28°C for 1 day (HG), as shown in Figure  5c , as all grow"
+          },
+          {
+            "value": 20,
+            "context": "est among all conditions. On the other hand, when incubated at 20°C for three days and for 5 days with HG (Figures 5d, 5"
+          },
+          {
+            "value": 20,
+            "context": "ters compared to non-incubation without HG (-HG). Incubated at 20°C for three days without HG (Figure  6c ) significantl"
+          },
+          {
+            "value": 28,
+            "context": "apply biofertilizer for direct sowing, the seeds incubated at 28°C for 1 day for hastening germination should be used fo"
+          },
+          {
+            "value": 28,
+            "context": "e plant growth promotion in this study. Incubation of seeds at 28°C for one day before coating was the best pretreatment"
+          },
+          {
+            "value": 28,
+            "context": "(a) The seeds without pretreatment, (b) The seeds incubated at 28°C for one day, (c) Incubated at 20°C for three days, ("
+          },
+          {
+            "value": 20,
+            "context": "(b) The seeds incubated at 28°C for one day, (c) Incubated at 20°C for three days, (d) Incubated at 20°C for three days "
+          },
+          {
+            "value": 20,
+            "context": "ne day, (c) Incubated at 20°C for three days, (d) Incubated at 20°C for three days and then at 28°C for one day, (e) Inc"
+          },
+          {
+            "value": 28,
+            "context": "r three days, (d) Incubated at 20°C for three days and then at 28°C for one day, (e) Incubated at 20°C for five days, an"
+          },
+          {
+            "value": 20,
+            "context": "for three days and then at 28°C for one day, (e) Incubated at 20°C for five days, and (f) Incubated at 20°C for five day"
+          },
+          {
+            "value": 20,
+            "context": "day, (e) Incubated at 20°C for five days, and (f) Incubated at 20°C for five days and then at 28°C for 1 day. Each white"
+          },
+          {
+            "value": 28,
+            "context": "five days, and (f) Incubated at 20°C for five days and then at 28°C for 1 day. Each white scale bar in the pictures indi"
+          },
+          {
+            "value": 28,
+            "context": "incubated. HG is the abbreviation for hastening germination at 28°C for 1 day. (a) Seeds without pretreatment, (b) Seeds"
+          },
+          {
+            "value": 28,
+            "context": "1 day. (a) Seeds without pretreatment, (b) Seeds incubated at 28°C for one day (+HG), (c) Seeds incubated at 20°C for th"
+          },
+          {
+            "value": 20,
+            "context": "ds incubated at 28°C for one day (+HG), (c) Seeds incubated at 20°C for three days, (d) Seeds incubated at 20°C for thre"
+          },
+          {
+            "value": 20,
+            "context": "Seeds incubated at 20°C for three days, (d) Seeds incubated at 20°C for three days and then moved to 28°C for 1 day (+HG"
+          },
+          {
+            "value": 20,
+            "context": "and then moved to 28°C for 1 day (+HG), (e) Seeds incubated at 20°C for 5 days, and (f) Seeds incubated at 20°C for 5 da"
+          },
+          {
+            "value": 20,
+            "context": "Seeds incubated at 20°C for 5 days, and (f) Seeds incubated at 20°C for 5 days and then moved to 28°C for 1 day (+HG). D"
+          },
+          {
+            "value": 28,
+            "context": "abbreviation for hastening germination by keeping the seeds at 28°C for 1 day. (a) Seeds without pretreatment, (b) Seeds"
+          },
+          {
+            "value": 28,
+            "context": "1 day. (a) Seeds without pretreatment, (b) Seeds incubated at 28°C for one day (+HG), (c) Seeds incubated at 20°C for th"
+          },
+          {
+            "value": 20,
+            "context": "ds incubated at 28°C for one day (+HG), (c) Seeds incubated at 20°C for three days, (d) Seeds incubated at 20°C for thre"
+          },
+          {
+            "value": 20,
+            "context": "Seeds incubated at 20°C for three days, (d) Seeds incubated at 20°C for three days and then moved to 28°C for one day (+"
+          },
+          {
+            "value": 20,
+            "context": "d then moved to 28°C for one day (+HG), (e) Seeds incubated at 20°C for five days, and (f) Seeds incubated at 20°C for f"
+          },
+          {
+            "value": 20,
+            "context": "ds incubated at 20°C for five days, and (f) Seeds incubated at 20°C for five days and then moved to 28°C for one day (+H"
+          }
+        ]
+      },
+      "gate_results": {
+        "gate1_naming": {
+          "pass": true,
+          "found": [
+            "aus",
+            "indica",
+            "koshihikari"
+          ],
+          "matched": [
+            "aus",
+            "indica",
+            "koshihikari"
+          ],
+          "unmatched": []
+        },
+        "gate2_value": {
+          "pass": true,
+          "paper_type": "Agronomy",
+          "valid_temps": [
+            2,
+            20,
+            28
+          ],
+          "invalid_temps": [],
+          "skipped": 0,
+          "criterion": ">=1 valid temperature for paper type: Agronomy"
+        },
+        "gate3_completeness": {
+          "pass": true,
+          "required_for_type": [
+            "varieties"
+          ],
+          "present_fields": [
+            "varieties"
+          ],
+          "missing_fields": [],
+          "criterion": "Required fields for Agronomy: ['varieties']"
+        }
+      },
+      "verdict": "VERIFIED",
+      "passed_gates": 3
+    },
+    {
+      "paper": "Analysis of protein composition in rice cultivar used for sake brewing, and their effects on nitrogen compounds in sake",
+      "file": "10.1002_cche.10036.xml",
+      "word_count": 5792,
+      "paper_type": "Agronomy",
+      "type_scores": {
+        "Physiology": 0.0,
+        "QTL_Genetics": 0.0,
+        "Molecular_Biology": 1.0359116022099446,
+        "Agronomy": 15.711325966850831
+      },
+      "fields": {
+        "varieties": [
+          "Japonica",
+          "Koshihikari",
+          "Nipponbare",
+          "aus",
+          "indica"
+        ],
+        "stresses": [
+          "heat"
+        ],
+        "phenotypes": [
+          "cat",
+          "k+",
+          "na+"
+        ],
+        "field_locations": [
+          "Figure",
+          "Gohyakumangoku",
+          "Japan",
+          "Japanese",
+          "Japanese \n \n\n \n\t \n\t\t Analyses",
+          "Japanese \n \n\n \n\t \n\t\t Characteristics",
+          "Japanese \n \n\n \n\t \n\t\t Characterization",
+          "Japanese \n \n\n \n\t \n\t\t Comprehensive",
+          "Japanese \n \n\n \n\t \n\t\t Differences",
+          "Japanese \n \n\n \n\t \n\t\t Dissolution"
+        ],
+        "temperatures": [
+          {
+            "value": 60,
+            "context": "bH) after drying 200 ll of the supernatant in a tin boat at 60°C.   | Small-scale brewing of sake  A small-scale brewing"
+          },
+          {
+            "value": 32,
+            "context": "ice grains during koji making was adjusted to approximately 32°C at the time of inoculation and gradually increased to 4"
+          },
+          {
+            "value": 45,
+            "context": "°C at the time of inoculation and gradually increased to 42-45°C as the A. oryzae mycelia grew. The duration of koji mak"
+          },
+          {
+            "value": 15,
+            "context": "izu koji, Soe and Odori stages, the mashing temperature was 15°C; this was reduced to 12°C at the second addition stage,"
+          },
+          {
+            "value": 12,
+            "context": "ages, the mashing temperature was 15°C; this was reduced to 12°C at the second addition stage, Naka, and 8°C at the thir"
+          },
+          {
+            "value": 8,
+            "context": "was reduced to 12°C at the second addition stage, Naka, and 8°C at the third addition stage, Tome. The fermentation temp"
+          },
+          {
+            "value": 1,
+            "context": "e, Tome. The fermentation temperature was then increased by 1°C per day to a maximum temperature of 15°C and maintained "
+          },
+          {
+            "value": 15,
+            "context": "s then increased by 1°C per day to a maximum temperature of 15°C and maintained at 15°C for 10 days. The sake was separa"
+          },
+          {
+            "value": 15,
+            "context": "per day to a maximum temperature of 15°C and maintained at 15°C for 10 days. The sake was separated from the solids by c"
+          },
+          {
+            "value": 60,
+            "context": "bH) after drying 200 ll of the supernatant in a tin boat at 60°C. Amino acid concentration was measured using an amino a"
+          },
+          {
+            "value": 60,
+            "context": "GmbH) after drying 200 ll of the supernatant in a tin boat at 60°C.   | Small-scale brewing of sake  A small-scale brewi"
+          },
+          {
+            "value": 15,
+            "context": "1°C per day to a maximum temperature of 15°C and maintained at 15°C for 10 days. The sake was separated from the solids "
+          },
+          {
+            "value": 60,
+            "context": "GmbH) after drying 200 ll of the supernatant in a tin boat at 60°C. Amino acid concentration was measured using an amino"
+          }
+        ]
+      },
+      "gate_results": {
+        "gate1_naming": {
+          "pass": true,
+          "found": [
+            "aus",
+            "indica",
+            "japonica",
+            "koshihikari",
+            "nipponbare"
+          ],
+          "matched": [
+            "aus",
+            "indica",
+            "japonica",
+            "koshihikari",
+            "nipponbare"
+          ],
+          "unmatched": []
+        },
+        "gate2_value": {
+          "pass": true,
+          "paper_type": "Agronomy",
+          "valid_temps": [
+            1,
+            8,
+            12,
+            15,
+            32,
+            45
+          ],
+          "invalid_temps": [
+            {
+              "value": 60,
+              "ctx": "bH) after drying 200 ll of the supernatant in a tin boat at "
+            },
+            {
+              "value": 60,
+              "ctx": "bH) after drying 200 ll of the supernatant in a tin boat at "
+            },
+            {
+              "value": 60,
+              "ctx": "GmbH) after drying 200 ll of the supernatant in a tin boat a"
+            },
+            {
+              "value": 60,
+              "ctx": "GmbH) after drying 200 ll of the supernatant in a tin boat a"
+            }
+          ],
+          "skipped": 0,
+          "criterion": ">=1 valid temperature for paper type: Agronomy"
+        },
+        "gate3_completeness": {
+          "pass": true,
+          "required_for_type": [
+            "varieties"
+          ],
+          "present_fields": [
+            "varieties"
+          ],
+          "missing_fields": [],
+          "criterion": "Required fields for Agronomy: ['varieties']"
+        }
+      },
+      "verdict": "VERIFIED",
+      "passed_gates": 3
+    },
+    {
+      "paper": "Surface disinfection influences the antioxidant capacity and GABA content of saline-treated brown rice (Oryza sativa L.)",
+      "file": "10.1002_cche.10544.xml",
+      "word_count": 5545,
+      "paper_type": "Agronomy",
+      "type_scores": {
+        "Physiology": 0.3606853020739405,
+        "QTL_Genetics": 0.0,
+        "Molecular_Biology": 0.18034265103697025,
+        "Agronomy": 2.885482416591524
+      },
+      "fields": {
+        "varieties": [
+          "Japonica",
+          "Koshihikari",
+          "aus",
+          "indica"
+        ],
+        "stresses": [
+          "heat",
+          "salt"
+        ],
+        "phenotypes": [
+          "cat",
+          "hydrogen peroxide",
+          "k+",
+          "na+",
+          "peroxidase",
+          "proline",
+          "sod"
+        ],
+        "field_locations": [
+          "Assay Kit",
+          "Co",
+          "Food Science",
+          "Fujieda",
+          "Glu",
+          "Health",
+          "Japan",
+          "Na",
+          "Ocimum",
+          "Pakistan Journal"
+        ],
+        "temperatures": [
+          {
+            "value": 30,
+            "context": "ompared with normal BR following treatment at approximately 30°C  (Owolabi et al., 2018) . Thus, SBR represents a potent"
+          },
+          {
+            "value": 30,
+            "context": "zuki &amp; Maekawa, 1999) . Then, BR was soaked for 24 h at 30°C in either 0% (distilled water: DW), 0.5%, 1%, 5%, or 10"
+          },
+          {
+            "value": 80,
+            "context": "er, it was ground using a mill (TI-200, CMT) and stored at -80°C. The powder was used for moisture, Na + , TP, amino aci"
+          },
+          {
+            "value": 40,
+            "context": "30 µm DVB/CAR/PDMS, Stableflex 2 cm; SUPELCO) for 20 min at 40°C before injection into a gas chromatography-mass spectro"
+          },
+          {
+            "value": 50,
+            "context": "Thermal desorption was performed in the splitless mode at 250°C for 3 min. The temperature of the column oven was mainta"
+          },
+          {
+            "value": 40,
+            "context": "3 min. The temperature of the column oven was maintained at 40°C for 4 min, and then increased to 250°C at a rate of 10°"
+          },
+          {
+            "value": 50,
+            "context": "en was maintained at 40°C for 4 min, and then increased to 250°C at a rate of 10°C/min, and held at that point for 5 min"
+          },
+          {
+            "value": 10,
+            "context": "at 40°C for 4 min, and then increased to 250°C at a rate of 10°C/min, and held at that point for 5 min. The detected pea"
+          },
+          {
+            "value": 25,
+            "context": "v/v acetone solution and extracted by stirring for 1 min at 25°C. The mixture was centrifuged at 13,040g for 5 min, and "
+          },
+          {
+            "value": 25,
+            "context": "c), mixed using a vortex mixer (Se-08; TAITEC) for 1 min at 25°C, and then extracted by ultrasound sonification (US-13KS"
+          },
+          {
+            "value": 37,
+            "context": "ted by ultrasound sonification (US-13KS; SND) for 10 min at 37°C. The mixture was centrifuged at 13,040g for 5 min and t"
+          },
+          {
+            "value": 37,
+            "context": "o each well, respectively, and the plates were incubated at 37°C. Fluorescence intensity was monitored at 2 min interval"
+          },
+          {
+            "value": 25,
+            "context": "v/v Folin-Ciocalteu's phenol reagent solution for 3 min at 25°C. The mixture was then mixed with 150 µl of 10% w/v sodiu"
+          },
+          {
+            "value": 37,
+            "context": "acid and extracted by ultrasound sonification for 10 min at 37°C. The mixture was centrifuged at 13,040g for 5 min, and "
+          },
+          {
+            "value": 39,
+            "context": "and phenylalanine (Phe). The column temperature was kept at 39°C. The FLD system was set for exposure at 250 nm and emis"
+          },
+          {
+            "value": 25,
+            "context": "n 1% w/v sodium dodecyl sulfate and extracted for 60 min at 25°C. The mixture was then centrifuged at 840g for 1 min, an"
+          },
+          {
+            "value": 30,
+            "context": "(Suzuki &amp; Maekawa, 1999) . Then, BR was soaked for 24 h at 30°C in either 0% (distilled water: DW), 0.5%, 1%, 5%, or"
+          },
+          {
+            "value": 40,
+            "context": "50/30 µm DVB/CAR/PDMS, Stableflex 2 cm; SUPELCO) for 20 min at 40°C before injection into a gas chromatography-mass spec"
+          },
+          {
+            "value": 40,
+            "context": "or 3 min. The temperature of the column oven was maintained at 40°C for 4 min, and then increased to 250°C at a rate of "
+          },
+          {
+            "value": 25,
+            "context": "0% v/v acetone solution and extracted by stirring for 1 min at 25°C. The mixture was centrifuged at 13,040g for 5 min, a"
+          },
+          {
+            "value": 25,
+            "context": "x/Dc), mixed using a vortex mixer (Se-08; TAITEC) for 1 min at 25°C, and then extracted by ultrasound sonification (US-1"
+          },
+          {
+            "value": 37,
+            "context": "racted by ultrasound sonification (US-13KS; SND) for 10 min at 37°C. The mixture was centrifuged at 13,040g for 5 min an"
+          },
+          {
+            "value": 37,
+            "context": "d to each well, respectively, and the plates were incubated at 37°C. Fluorescence intensity was monitored at 2 min inter"
+          },
+          {
+            "value": 25,
+            "context": "50% v/v Folin-Ciocalteu's phenol reagent solution for 3 min at 25°C. The mixture was then mixed with 150 µl of 10% w/v s"
+          },
+          {
+            "value": 37,
+            "context": "ic acid and extracted by ultrasound sonification for 10 min at 37°C. The mixture was centrifuged at 13,040g for 5 min, a"
+          },
+          {
+            "value": 39,
+            "context": "), and phenylalanine (Phe). The column temperature was kept at 39°C. The FLD system was set for exposure at 250 nm and e"
+          },
+          {
+            "value": 25,
+            "context": "d in 1% w/v sodium dodecyl sulfate and extracted for 60 min at 25°C. The mixture was then centrifuged at 840g for 1 min,"
+          }
+        ]
+      },
+      "gate_results": {
+        "gate1_naming": {
+          "pass": true,
+          "found": [
+            "aus",
+            "indica",
+            "japonica",
+            "koshihikari"
+          ],
+          "matched": [
+            "aus",
+            "indica",
+            "japonica",
+            "koshihikari"
+          ],
+          "unmatched": []
+        },
+        "gate2_value": {
+          "pass": true,
+          "paper_type": "Agronomy",
+          "valid_temps": [
+            10,
+            25,
+            30,
+            37,
+            39,
+            40,
+            50
+          ],
+          "invalid_temps": [
+            {
+              "value": 80,
+              "ctx": "er, it was ground using a mill (TI-200, CMT) and stored at -"
+            }
+          ],
+          "skipped": 0,
+          "criterion": ">=1 valid temperature for paper type: Agronomy"
+        },
+        "gate3_completeness": {
+          "pass": true,
+          "required_for_type": [
+            "varieties"
+          ],
+          "present_fields": [
+            "varieties"
+          ],
+          "missing_fields": [],
+          "criterion": "Required fields for Agronomy: ['varieties']"
+        }
+      },
+      "verdict": "VERIFIED",
+      "passed_gates": 3
+    },
+    {
+      "paper": "Root morphological-physiological traits for japonica/indica hybrid rice with better yield performance under low N condit",
+      "file": "10.1002_fes3.355.xml",
+      "word_count": 10758,
+      "paper_type": "Agronomy",
+      "type_scores": {
+        "Physiology": 1.0224948875255624,
+        "QTL_Genetics": 0.18590816136828406,
+        "Molecular_Biology": 0.09295408068414203,
+        "Agronomy": 15.98810187767243
+      },
+      "fields": {
+        "varieties": [
+          "Nipponbare",
+          "aus",
+          "indica",
+          "japonica"
+        ],
+        "stresses": [
+          "drought",
+          "submergence"
+        ],
+        "phenotypes": [
+          "biomass",
+          "cat",
+          "catalase",
+          "dry weight",
+          "grain yield",
+          "heading date",
+          "k+",
+          "na+",
+          "panicle number",
+          "pod",
+          "root length",
+          "shoot"
+        ],
+        "yield_range": [
+          11.6,
+          180.0
+        ],
+        "field_locations": [
+          "China",
+          "Chinese \n \n\n \n\t \n\t\t Yield",
+          "Figure",
+          "Plant Science",
+          "Plant Sciences",
+          "Southeast China",
+          "Table",
+          "Yugongqiao Experimental"
+        ],
+        "temperatures": [
+          {
+            "value": 5,
+            "context": "ere placed in a forced-air oven (UF 260, Memmert Corp.) at 105°C for 1 h and then dried at 70°C for 80 h to a constant w"
+          },
+          {
+            "value": 70,
+            "context": "(UF 260, Memmert Corp.) at 105°C for 1 h and then dried at 70°C for 80 h to a constant weight. In order to determine roo"
+          },
+          {
+            "value": 70,
+            "context": "er bags and in a forced-air oven (UF 260, Memmert Corp.) at 70°C for 80 h to determine root biomass of rice varieties.  "
+          },
+          {
+            "value": 70,
+            "context": "ima et al., 1992) . The extracts were pooled and stored at -70°C and then were used to determine the concentration of Z "
+          },
+          {
+            "value": 80,
+            "context": "0 ml of ethanol and incubated in a 15 ml centrifuge tube at 80°C for 0.5 h and then centrifuged at 15,000 g for 20 min a"
+          },
+          {
+            "value": 70,
+            "context": "ven (UF 260, Memmert Corp.) at 105°C for 1 h and then dried at 70°C for 80 h to a constant weight. In order to determine"
+          },
+          {
+            "value": 70,
+            "context": "paper bags and in a forced-air oven (UF 260, Memmert Corp.) at 70°C for 80 h to determine root biomass of rice varieties"
+          },
+          {
+            "value": 80,
+            "context": "o 10 ml of ethanol and incubated in a 15 ml centrifuge tube at 80°C for 0.5 h and then centrifuged at 15,000 g for 20 mi"
+          }
+        ]
+      },
+      "gate_results": {
+        "gate1_naming": {
+          "pass": true,
+          "found": [
+            "aus",
+            "indica",
+            "japonica",
+            "nipponbare"
+          ],
+          "matched": [
+            "aus",
+            "indica",
+            "japonica",
+            "nipponbare"
+          ],
+          "unmatched": []
+        },
+        "gate2_value": {
+          "pass": true,
+          "paper_type": "Agronomy",
+          "valid_temps": [
+            5
+          ],
+          "invalid_temps": [
+            {
+              "value": 70,
+              "ctx": "(UF 260, Memmert Corp.) at 105°C for 1 h and then dried at 7"
+            },
+            {
+              "value": 70,
+              "ctx": "er bags and in a forced-air oven (UF 260, Memmert Corp.) at "
+            },
+            {
+              "value": 70,
+              "ctx": "ima et al., 1992) . The extracts were pooled and stored at -"
+            },
+            {
+              "value": 80,
+              "ctx": "0 ml of ethanol and incubated in a 15 ml centrifuge tube at "
+            },
+            {
+              "value": 70,
+              "ctx": "ven (UF 260, Memmert Corp.) at 105°C for 1 h and then dried "
+            }
+          ],
+          "skipped": 0,
+          "criterion": ">=1 valid temperature for paper type: Agronomy"
+        },
+        "gate3_completeness": {
+          "pass": true,
+          "required_for_type": [
+            "varieties"
+          ],
+          "present_fields": [
+            "varieties"
+          ],
+          "missing_fields": [],
+          "criterion": "Required fields for Agronomy: ['varieties']"
+        }
+      },
+      "verdict": "VERIFIED",
+      "passed_gates": 3
+    },
+    {
+      "paper": "Quantitative trait loci, candidate genes, and breeding lines to improve salt tolerance at the flowering and seedling sta",
+      "file": "10.1002_fes3.433.xml",
+      "word_count": 14791,
+      "paper_type": "QTL_Genetics",
+      "type_scores": {
+        "Physiology": 0.8789128524102495,
+        "QTL_Genetics": 16.023257386248392,
+        "Molecular_Biology": 3.3804340477317285,
+        "Agronomy": 3.5832600905956324
+      },
+      "fields": {
+        "varieties": [
+          "FL478",
+          "IR29",
+          "KDML105",
+          "Koshihikari",
+          "Nipponbare",
+          "Nona Bokra",
+          "Pokkali",
+          "aus",
+          "indica",
+          "japonica"
+        ],
+        "stresses": [
+          "alkalinity",
+          "cold",
+          "drought",
+          "heat",
+          "salt",
+          "submergence"
+        ],
+        "phenotypes": [
+          "cat",
+          "chlorophyll",
+          "grain yield",
+          "heading date",
+          "k+",
+          "na+",
+          "na/k",
+          "panicle number",
+          "peroxidase",
+          "plant height",
+          "proline",
+          "root length",
+          "shoot",
+          "sod",
+          "spikelet fertility"
+        ],
+        "qtl_names": [
+          "qDTF2.27",
+          "qDTF4.34a",
+          "qDTF4.34b",
+          "qEBT11.09",
+          "qEBT6.27",
+          "qEBT7.6",
+          "qEBT8.1",
+          "qFGP11.2",
+          "qFGP4.26",
+          "qFGP4.27",
+          "qFGW6.26",
+          "qFKC10.17",
+          "qFKC10.17.",
+          "qFKC6.26",
+          "qFNC6.22",
+          "qFNC6.27",
+          "qFRSP4.1s",
+          "qGY11.2",
+          "qGY4.1s",
+          "qGY7.17"
+        ],
+        "temperatures": [
+          {
+            "value": 55,
+            "context": "igested using 5 ml of HNO 3 and 3 ml of 30% H 2 O 2 at 152-155°C for 3 h  (Jones &amp; Case, 1990) . After digestion, ap"
+          },
+          {
+            "value": 80,
+            "context": "were placed in liquid N during collection and stored in a -80°C freezer until RNA extraction.  For flowering stage candi"
+          }
+        ]
+      },
+      "gate_results": {
+        "gate1_naming": {
+          "pass": true,
+          "found": [
+            "aus",
+            "fl478",
+            "indica",
+            "ir29",
+            "japonica",
+            "kdml105",
+            "koshihikari",
+            "nipponbare",
+            "nona bokra",
+            "pokkali"
+          ],
+          "matched": [
+            "aus",
+            "fl478",
+            "indica",
+            "ir29",
+            "japonica",
+            "kdml105",
+            "koshihikari",
+            "nipponbare",
+            "nona bokra",
+            "pokkali"
+          ],
+          "unmatched": []
+        },
+        "gate2_value": {
+          "pass": false,
+          "paper_type": "QTL_Genetics",
+          "valid_temps": [],
+          "invalid_temps": [
+            {
+              "value": 55,
+              "ctx": "igested using 5 ml of HNO 3 and 3 ml of 30% H 2 O 2 at 152-1"
+            },
+            {
+              "value": 80,
+              "ctx": "were placed in liquid N during collection and stored in a -8"
+            }
+          ],
+          "skipped": 0,
+          "criterion": ">=1 valid temperature for paper type: QTL_Genetics"
+        },
+        "gate3_completeness": {
+          "pass": true,
+          "required_for_type": [
+            "varieties"
+          ],
+          "present_fields": [
+            "varieties"
+          ],
+          "missing_fields": [],
+          "criterion": "Required fields for QTL_Genetics: ['varieties']"
+        }
+      },
+      "verdict": "PROVISIONAL",
+      "passed_gates": 2
+    },
+    {
+      "paper": "Physicochemical and nutritional properties of rice as affected by parboiling steaming time at atmospheric pressure and v",
+      "file": "10.1002_fsn3.600.xml",
+      "word_count": 8986,
+      "paper_type": "Agronomy",
+      "type_scores": {
+        "Physiology": 0.0,
+        "QTL_Genetics": 0.11128421989761852,
+        "Molecular_Biology": 0.0,
+        "Agronomy": 8.902737591809482
+      },
+      "fields": {
+        "varieties": [
+          "Aus",
+          "Indica",
+          "aus",
+          "indica"
+        ],
+        "stresses": [
+          "drought",
+          "heat"
+        ],
+        "phenotypes": [
+          "cat",
+          "k+",
+          "na+",
+          "sod"
+        ],
+        "field_locations": [
+          "Africa",
+          "African",
+          "Agriculture",
+          "August",
+          "Benin",
+          "Benin Steaming",
+          "Benin Variety",
+          "Cameroon",
+          "Cotonou",
+          "Europe"
+        ],
+        "temperatures": [
+          {
+            "value": 8,
+            "context": "Visco Analyzer (RVA) was switched on and allowed to cool to 8°C before the start of the analysis. The rest of the test p"
+          },
+          {
+            "value": 0,
+            "context": "f whole grains was cooked in deionized water for 10 min at 400°C. From the 11th min, 10 grains were removed every 1 min "
+          },
+          {
+            "value": 85,
+            "context": "41, and WITA4, were soaked at the same initial temperature (85°C) and steamed for 5, 15, 25, 35, and 45 min.  Except for"
+          },
+          {
+            "value": 85,
+            "context": "died varieties except NERICA1 when a soaking temperature of 85°C is used. Optimum steaming time of 25 min has been propo"
+          }
+        ]
+      },
+      "gate_results": {
+        "gate1_naming": {
+          "pass": true,
+          "found": [
+            "aus",
+            "indica"
+          ],
+          "matched": [
+            "aus",
+            "indica"
+          ],
+          "unmatched": []
+        },
+        "gate2_value": {
+          "pass": true,
+          "paper_type": "Agronomy",
+          "valid_temps": [
+            0,
+            8
+          ],
+          "invalid_temps": [
+            {
+              "value": 85,
+              "ctx": "41, and WITA4, were soaked at the same initial temperature ("
+            },
+            {
+              "value": 85,
+              "ctx": "died varieties except NERICA1 when a soaking temperature of "
+            }
+          ],
+          "skipped": 0,
+          "criterion": ">=1 valid temperature for paper type: Agronomy"
+        },
+        "gate3_completeness": {
+          "pass": true,
+          "required_for_type": [
+            "varieties"
+          ],
+          "present_fields": [
+            "varieties"
+          ],
+          "missing_fields": [],
+          "criterion": "Required fields for Agronomy: ['varieties']"
+        }
+      },
+      "verdict": "VERIFIED",
+      "passed_gates": 3
+    },
+    {
+      "paper": "Root colonization of a rice growth promoting strain of Enterobacter cloacae",
+      "file": "10.1002_jobm.201000342.xml",
+      "word_count": 4520,
+      "paper_type": "QTL_Genetics",
+      "type_scores": {
+        "Physiology": 0.0,
+        "QTL_Genetics": 5.752212389380531,
+        "Molecular_Biology": 0.6637168141592921,
+        "Agronomy": 3.0973451327433628
+      },
+      "fields": {
+        "varieties": [
+          "IR20",
+          "IR64",
+          "aus",
+          "indica"
+        ],
+        "stresses": [
+          "cold"
+        ],
+        "phenotypes": [
+          "cat",
+          "fresh weight",
+          "k+",
+          "na+",
+          "root length",
+          "shoot"
+        ],
+        "temperatures": [
+          {
+            "value": 1,
+            "context": "on top of them. Gnotobiotic plants were then grown at 25 ± 1 °C with 16 h day, 8 h night cycle. Four day old seedlings w"
+          },
+          {
+            "value": 80,
+            "context": "dual control and inoculated plants were dried completely at 80 °C for 48 h. The dried shoot samples were ground to fine "
+          },
+          {
+            "value": 80,
+            "context": "ividual control and inoculated plants were dried completely at 80 °C for 48 h. The dried shoot samples were ground to fi"
+          }
+        ]
+      },
+      "gate_results": {
+        "gate1_naming": {
+          "pass": true,
+          "found": [
+            "aus",
+            "indica",
+            "ir20",
+            "ir64"
+          ],
+          "matched": [
+            "aus",
+            "indica",
+            "ir20",
+            "ir64"
+          ],
+          "unmatched": []
+        },
+        "gate2_value": {
+          "pass": true,
+          "paper_type": "QTL_Genetics",
+          "valid_temps": [
+            1
+          ],
+          "invalid_temps": [
+            {
+              "value": 80,
+              "ctx": "dual control and inoculated plants were dried completely at "
+            },
+            {
+              "value": 80,
+              "ctx": "ividual control and inoculated plants were dried completely "
+            }
+          ],
+          "skipped": 0,
+          "criterion": ">=1 valid temperature for paper type: QTL_Genetics"
+        },
+        "gate3_completeness": {
+          "pass": true,
+          "required_for_type": [
+            "varieties"
+          ],
+          "present_fields": [
+            "varieties"
+          ],
+          "missing_fields": [],
+          "criterion": "Required fields for QTL_Genetics: ['varieties']"
+        }
+      },
+      "verdict": "VERIFIED",
+      "passed_gates": 3
+    },
+    {
+      "paper": "Rice yield and nutrient uptake as affected by cyanobacteria and soil amendments-a pot experiment",
+      "file": "10.1002_jpln.200522013.xml",
+      "word_count": 4705,
+      "paper_type": "Agronomy",
+      "type_scores": {
+        "Physiology": 0.21253985122210414,
+        "QTL_Genetics": 0.0,
+        "Molecular_Biology": 0.0,
+        "Agronomy": 13.602550478214665
+      },
+      "fields": {
+        "varieties": [
+          "Aus",
+          "Japonica",
+          "Koshihikari",
+          "aus",
+          "indica",
+          "japonica"
+        ],
+        "stresses": [
+          "submergence"
+        ],
+        "phenotypes": [
+          "biomass",
+          "cat",
+          "dry weight",
+          "grain yield",
+          "k+",
+          "na+",
+          "shoot"
+        ],
+        "field_locations": [
+          "China",
+          "Japanese",
+          "Tab",
+          "Tottori University"
+        ],
+        "temperatures": [
+          {
+            "value": 70,
+            "context": "ap water followed by distilled water and then oven-dried at 70°C. After determining the dry matter, the plant samples we"
+          },
+          {
+            "value": 70,
+            "context": "h tap water followed by distilled water and then oven-dried at 70°C. After determining the dry matter, the plant samples"
+          }
+        ]
+      },
+      "gate_results": {
+        "gate1_naming": {
+          "pass": true,
+          "found": [
+            "aus",
+            "indica",
+            "japonica",
+            "koshihikari"
+          ],
+          "matched": [
+            "aus",
+            "indica",
+            "japonica",
+            "koshihikari"
+          ],
+          "unmatched": []
+        },
+        "gate2_value": {
+          "pass": false,
+          "paper_type": "Agronomy",
+          "valid_temps": [],
+          "invalid_temps": [
+            {
+              "value": 70,
+              "ctx": "ap water followed by distilled water and then oven-dried at "
+            },
+            {
+              "value": 70,
+              "ctx": "h tap water followed by distilled water and then oven-dried "
+            }
+          ],
+          "skipped": 0,
+          "criterion": ">=1 valid temperature for paper type: Agronomy"
+        },
+        "gate3_completeness": {
+          "pass": true,
+          "required_for_type": [
+            "varieties"
+          ],
+          "present_fields": [
+            "varieties"
+          ],
+          "missing_fields": [],
+          "criterion": "Required fields for Agronomy: ['varieties']"
+        }
+      },
+      "verdict": "PROVISIONAL",
+      "passed_gates": 2
+    },
+    {
+      "paper": "Investigation of clomazone-tolerance mechanism in a long-grain cultivar of rice",
+      "file": "10.1002_ps.6274.xml",
+      "word_count": 5013,
+      "paper_type": "Molecular_Biology",
+      "type_scores": {
+        "Physiology": 0.19948134849391583,
+        "QTL_Genetics": 1.7953321364452424,
+        "Molecular_Biology": 5.784959106323559,
+        "Agronomy": 1.196888090963495
+      },
+      "fields": {
+        "varieties": [
+          "Aus",
+          "Kasalath",
+          "Koshihikari",
+          "Nipponbare",
+          "aus",
+          "indica",
+          "japonica"
+        ],
+        "phenotypes": [
+          "cat",
+          "chlorophyll",
+          "fresh weight",
+          "k+",
+          "na+",
+          "shoot",
+          "sod"
+        ],
+        "fold_change_range": [
+          100.0,
+          1000.0
+        ],
+        "temperatures": [
+          {
+            "value": 25,
+            "context": "e soaked in dimethyl sulfoxide and incubated in the dark at 25 °C for 2 days. The absorbance of the extracts was measure"
+          },
+          {
+            "value": 22,
+            "context": "1, or 1000 nM). The dishes were kept in a growth chamber at 22 °C under fluorescent light (approximately 70 μmol•m -2 •s"
+          },
+          {
+            "value": 25,
+            "context": "were soaked in dimethyl sulfoxide and incubated in the dark at 25 °C for 2 days. The absorbance of the extracts was meas"
+          },
+          {
+            "value": 22,
+            "context": "0, 1, or 1000 nM). The dishes were kept in a growth chamber at 22 °C under fluorescent light (approximately 70 μmol•m -2"
+          }
+        ]
+      },
+      "gate_results": {
+        "gate1_naming": {
+          "pass": true,
+          "found": [
+            "aus",
+            "indica",
+            "japonica",
+            "kasalath",
+            "koshihikari",
+            "nipponbare"
+          ],
+          "matched": [
+            "aus",
+            "indica",
+            "japonica",
+            "kasalath",
+            "koshihikari",
+            "nipponbare"
+          ],
+          "unmatched": []
+        },
+        "gate2_value": {
+          "pass": true,
+          "paper_type": "Molecular_Biology",
+          "valid_temps": [
+            22,
+            25
+          ],
+          "invalid_temps": [],
+          "skipped": 0,
+          "criterion": ">=1 valid temperature for paper type: Molecular_Biology"
+        },
+        "gate3_completeness": {
+          "pass": true,
+          "required_for_type": [
+            "varieties"
+          ],
+          "present_fields": [
+            "varieties"
+          ],
+          "missing_fields": [],
+          "criterion": "Required fields for Molecular_Biology: ['varieties']"
+        }
+      },
+      "verdict": "VERIFIED",
+      "passed_gates": 3
+    },
+    {
+      "paper": "Chapter 16 Rice Doubled Haploids and Breeding",
+      "file": "10.1007_978-1-4020-8854-4_16.xml",
+      "word_count": 3567,
+      "paper_type": "Agronomy",
+      "type_scores": {
+        "Physiology": 0.8410428931875525,
+        "QTL_Genetics": 1.1213905242500701,
+        "Molecular_Biology": 0.5606952621250351,
+        "Agronomy": 2.523128679562658
+      },
+      "fields": {
+        "varieties": [
+          "Aus",
+          "Azucena",
+          "IR64",
+          "Japonica",
+          "indica",
+          "japonica"
+        ],
+        "stresses": [
+          "cold",
+          "drought"
+        ],
+        "phenotypes": [
+          "cat",
+          "k+",
+          "na+",
+          "shoot"
+        ],
+        "field_locations": [
+          "Agriculture",
+          "Crop Improvement",
+          "Crop Plants",
+          "France",
+          "Higher Plants",
+          "Hungary",
+          "International Agricultural",
+          "Oryza",
+          "South",
+          "Szarvas"
+        ],
+        "temperatures": [
+          {
+            "value": 6,
+            "context": "h tap water and covered with PVC bags and cold treated at 5-6°C for about 2-weeks. Following the cold pretreatment the p"
+          },
+          {
+            "value": 28,
+            "context": "er isolation, the cultures were kept in a dark incubator at 28°C until the appearance of calli (about 4-5 weeks). For re"
+          },
+          {
+            "value": 28,
+            "context": "s (20 μE/m 2 /s irradiance) in a culture room at a constant 28°C temperature. The green regenerated plantlets were separ"
+          },
+          {
+            "value": 28,
+            "context": "After isolation, the cultures were kept in a dark incubator at 28°C until the appearance of calli (about 4-5 weeks). For"
+          }
+        ]
+      },
+      "gate_results": {
+        "gate1_naming": {
+          "pass": true,
+          "found": [
+            "aus",
+            "azucena",
+            "indica",
+            "ir64",
+            "japonica"
+          ],
+          "matched": [
+            "aus",
+            "azucena",
+            "indica",
+            "ir64",
+            "japonica"
+          ],
+          "unmatched": []
+        },
+        "gate2_value": {
+          "pass": true,
+          "paper_type": "Agronomy",
+          "valid_temps": [
+            6,
+            28
+          ],
+          "invalid_temps": [],
+          "skipped": 0,
+          "criterion": ">=1 valid temperature for paper type: Agronomy"
+        },
+        "gate3_completeness": {
+          "pass": true,
+          "required_for_type": [
+            "varieties"
+          ],
+          "present_fields": [
+            "varieties"
+          ],
+          "missing_fields": [],
+          "criterion": "Required fields for Agronomy: ['varieties']"
+        }
+      },
+      "verdict": "VERIFIED",
+      "passed_gates": 3
+    },
+    {
+      "paper": "Candidate genes for drought tolerance and improved productivity in rice (Oryza sativa L.)",
+      "file": "10.1007_bf02705237.xml",
+      "word_count": 3023,
+      "paper_type": "QTL_Genetics",
+      "type_scores": {
+        "Physiology": 0.33079722130334105,
+        "QTL_Genetics": 5.623552762156798,
+        "Molecular_Biology": 0.0,
+        "Agronomy": 0.33079722130334105
+      },
+      "fields": {
+        "varieties": [
+          "Azucena",
+          "IR20",
+          "IR64",
+          "Indica",
+          "Japonica",
+          "Moroberekan",
+          "aus"
+        ],
+        "stresses": [
+          "drought",
+          "heat"
+        ],
+        "phenotypes": [
+          "cat",
+          "dry weight",
+          "hydrogen peroxide",
+          "k+",
+          "na+",
+          "plant height",
+          "root length",
+          "shoot"
+        ],
+        "temperatures": [
+          {
+            "value": 1,
+            "context": "In the step-up PCR, the annealing temperature increased by 1°C per cycle for 8-9 cycles. Once the specific annealing tem"
+          },
+          {
+            "value": 25,
+            "context": "aining 10X PCR buffer (1X contains 10 mM Tris Cl, pH 8.8 at 25°C, 50 mM KCl, 1.5 mM MgCl 2 ), 15 pmol of each primer (Si"
+          },
+          {
+            "value": 94,
+            "context": "overlay. Thermal conditions such as initial denaturation at 94°C for 5 min, followed by 35 cycles at 94°C for 1 min, 72°"
+          },
+          {
+            "value": 94,
+            "context": "al denaturation at 94°C for 5 min, followed by 35 cycles at 94°C for 1 min, 72°C for 1 min and a final extension of 72°C"
+          },
+          {
+            "value": 72,
+            "context": "at 94°C for 5 min, followed by 35 cycles at 94°C for 1 min, 72°C for 1 min and a final extension of 72°C for 5 min were "
+          },
+          {
+            "value": 72,
+            "context": "at 94°C for 1 min, 72°C for 1 min and a final extension of 72°C for 5 min were common to all. Variations were observed o"
+          },
+          {
+            "value": 25,
+            "context": "ontaining 10X PCR buffer (1X contains 10 mM Tris Cl, pH 8.8 at 25°C, 50 mM KCl, 1.5 mM MgCl 2 ), 15 pmol of each primer "
+          },
+          {
+            "value": 94,
+            "context": "il overlay. Thermal conditions such as initial denaturation at 94°C for 5 min, followed by 35 cycles at 94°C for 1 min, "
+          },
+          {
+            "value": 94,
+            "context": "itial denaturation at 94°C for 5 min, followed by 35 cycles at 94°C for 1 min, 72°C for 1 min and a final extension of 7"
+          }
+        ]
+      },
+      "gate_results": {
+        "gate1_naming": {
+          "pass": true,
+          "found": [
+            "aus",
+            "azucena",
+            "indica",
+            "ir20",
+            "ir64",
+            "japonica",
+            "moroberekan"
+          ],
+          "matched": [
+            "aus",
+            "azucena",
+            "indica",
+            "ir20",
+            "ir64",
+            "japonica",
+            "moroberekan"
+          ],
+          "unmatched": []
+        },
+        "gate2_value": {
+          "pass": true,
+          "paper_type": "QTL_Genetics",
+          "valid_temps": [
+            72,
+            94
+          ],
+          "invalid_temps": [
+            {
+              "value": 1,
+              "ctx": "In the step-up PCR, the annealing temperature increased by 1"
+            },
+            {
+              "value": 25,
+              "ctx": "aining 10X PCR buffer (1X contains 10 mM Tris Cl, pH 8.8 at "
+            },
+            {
+              "value": 25,
+              "ctx": "ontaining 10X PCR buffer (1X contains 10 mM Tris Cl, pH 8.8 "
+            }
+          ],
+          "skipped": 0,
+          "criterion": ">=1 valid temperature for paper type: QTL_Genetics"
+        },
+        "gate3_completeness": {
+          "pass": true,
+          "required_for_type": [
+            "varieties"
+          ],
+          "present_fields": [
+            "varieties"
+          ],
+          "missing_fields": [],
+          "criterion": "Required fields for QTL_Genetics: ['varieties']"
+        }
+      },
+      "verdict": "VERIFIED",
+      "passed_gates": 3
+    },
+    {
+      "paper": "Assessment of Genetic Diversity Among Rice Genotypes with Differential Adaptations to Salinity Using Physio-morphologica",
+      "file": "10.1007_bf03263252.xml",
+      "word_count": 3678,
+      "paper_type": "QTL_Genetics",
+      "type_scores": {
+        "Physiology": 0.2718868950516585,
+        "QTL_Genetics": 6.797172376291463,
+        "Molecular_Biology": 0.0,
+        "Agronomy": 1.3594344752582928
+      },
+      "fields": {
+        "varieties": [
+          "Azucena",
+          "Basmati",
+          "Indica",
+          "Pokkali",
+          "aus",
+          "indica",
+          "japonica"
+        ],
+        "stresses": [
+          "salt"
+        ],
+        "phenotypes": [
+          "biomass",
+          "cat",
+          "dry weight",
+          "k+",
+          "na+",
+          "shoot",
+          "sod"
+        ],
+        "ssr_markers": [
+          "RM133",
+          "RM219",
+          "RM308",
+          "RM320",
+          "RM325",
+          "RM344",
+          "RM347"
+        ],
+        "temperatures": [
+          {
+            "value": 37,
+            "context": "EDTA, pH 8.0) containing 25 μg ml -1 RNase-A, incubated at 37°C for 30 min and extracted with chloroform: isoamyl alcoho"
+          },
+          {
+            "value": 95,
+            "context": "6 V thermocycler (MJ Research) with initial denaturation at 95 °C for 5 min; followed by 40 amplification cycles of dena"
+          },
+          {
+            "value": 94,
+            "context": "5 min; followed by 40 amplification cycles of denaturing at 94 °C for 1 min, annealing at 50 °C for 1 min, extension at "
+          },
+          {
+            "value": 50,
+            "context": "ation cycles of denaturing at 94 °C for 1 min, annealing at 50 °C for 1 min, extension at 72 °C for 2 min and final exte"
+          },
+          {
+            "value": 72,
+            "context": "94 °C for 1 min, annealing at 50 °C for 1 min, extension at 72 °C for 2 min and final extension at 72 °C for 15 min. The"
+          },
+          {
+            "value": 72,
+            "context": "1 min, extension at 72 °C for 2 min and final extension at 72 °C for 15 min. The PCR products were resolved by electroph"
+          },
+          {
+            "value": 37,
+            "context": "mM EDTA, pH 8.0) containing 25 μg ml -1 RNase-A, incubated at 37°C for 30 min and extracted with chloroform: isoamyl alc"
+          },
+          {
+            "value": 95,
+            "context": "M 96 V thermocycler (MJ Research) with initial denaturation at 95 °C for 5 min; followed by 40 amplification cycles of d"
+          },
+          {
+            "value": 94,
+            "context": "or 5 min; followed by 40 amplification cycles of denaturing at 94 °C for 1 min, annealing at 50 °C for 1 min, extension "
+          },
+          {
+            "value": 50,
+            "context": "fication cycles of denaturing at 94 °C for 1 min, annealing at 50 °C for 1 min, extension at 72 °C for 2 min and final e"
+          },
+          {
+            "value": 72,
+            "context": "at 94 °C for 1 min, annealing at 50 °C for 1 min, extension at 72 °C for 2 min and final extension at 72 °C for 15 min. "
+          },
+          {
+            "value": 72,
+            "context": "for 1 min, extension at 72 °C for 2 min and final extension at 72 °C for 15 min. The PCR products were resolved by elect"
+          }
+        ]
+      },
+      "gate_results": {
+        "gate1_naming": {
+          "pass": true,
+          "found": [
+            "aus",
+            "azucena",
+            "basmati",
+            "indica",
+            "japonica",
+            "pokkali"
+          ],
+          "matched": [
+            "aus",
+            "azucena",
+            "basmati",
+            "indica",
+            "japonica",
+            "pokkali"
+          ],
+          "unmatched": []
+        },
+        "gate2_value": {
+          "pass": true,
+          "paper_type": "QTL_Genetics",
+          "valid_temps": [
+            37,
+            50,
+            72,
+            94,
+            95
+          ],
+          "invalid_temps": [],
+          "skipped": 0,
+          "criterion": ">=1 valid temperature for paper type: QTL_Genetics"
+        },
+        "gate3_completeness": {
+          "pass": true,
+          "required_for_type": [
+            "varieties"
+          ],
+          "present_fields": [
+            "varieties"
+          ],
+          "missing_fields": [],
+          "criterion": "Required fields for QTL_Genetics: ['varieties']"
+        }
+      },
+      "verdict": "VERIFIED",
+      "passed_gates": 3
+    },
+    {
+      "paper": "Mapping of QTLs Controlling Na + , K + and Cl -Ion Concentrations in Salt Tolerant Indica Rice Variety CSR27",
+      "file": "10.1007_bf03263312.xml",
+      "word_count": 6587,
+      "paper_type": "QTL_Genetics",
+      "type_scores": {
+        "Physiology": 0.3036283588887202,
+        "QTL_Genetics": 32.3364202216487,
+        "Molecular_Biology": 0.1518141794443601,
+        "Agronomy": 0.4554425383330803
+      },
+      "fields": {
+        "varieties": [
+          "Basmati",
+          "IR28",
+          "IR29",
+          "Nona Bokra",
+          "Pokkali",
+          "aus",
+          "basmati",
+          "indica"
+        ],
+        "stresses": [
+          "salt",
+          "submergence"
+        ],
+        "phenotypes": [
+          "cat",
+          "dry weight",
+          "k+",
+          "na+",
+          "na/k",
+          "shoot",
+          "sod"
+        ],
+        "qtl_names": [
+          "qKLR8-1"
+        ],
+        "ssr_markers": [
+          "RM128",
+          "RM145",
+          "RM160",
+          "RM186",
+          "RM201",
+          "RM23",
+          "RM280",
+          "RM281",
+          "RM294",
+          "RM324",
+          "RM333",
+          "RM3395",
+          "RM3732",
+          "RM563",
+          "RM5699",
+          "RM572"
+        ],
+        "temperatures": [
+          {
+            "value": 55,
+            "context": "seeds were harvested 25-30 days after crossing and dried at 55°C for five days to break seed dormancy, if any. Pre-germi"
+          },
+          {
+            "value": 90,
+            "context": "ml or 15 ml of 100 mM glacial acetic acid, respectively at 90°C for two hours in a water bath. The samples were then coo"
+          },
+          {
+            "value": 94,
+            "context": "aq DNA polymerase. The PCR involved initial denaturation at 94 °C for 5 min, followed by 35 cycles of denaturation at 94"
+          },
+          {
+            "value": 94,
+            "context": "t 94 °C for 5 min, followed by 35 cycles of denaturation at 94 °C for 1 min, primer annealing at 55-65°C for 1 min and p"
+          },
+          {
+            "value": 65,
+            "context": "of denaturation at 94 °C for 1 min, primer annealing at 55-65°C for 1 min and primer extension at 72°C for 2 min. After "
+          },
+          {
+            "value": 72,
+            "context": "imer annealing at 55-65°C for 1 min and primer extension at 72°C for 2 min. After 35 cycles a final extension at 72°C fo"
+          },
+          {
+            "value": 72,
+            "context": "ion at 72°C for 2 min. After 35 cycles a final extension at 72°C for 7 min was performed. The amplified PCR products wer"
+          },
+          {
+            "value": 55,
+            "context": "1 seeds were harvested 25-30 days after crossing and dried at 55°C for five days to break seed dormancy, if any. Pre-ger"
+          },
+          {
+            "value": 90,
+            "context": "30 ml or 15 ml of 100 mM glacial acetic acid, respectively at 90°C for two hours in a water bath. The samples were then "
+          },
+          {
+            "value": 94,
+            "context": "f Taq DNA polymerase. The PCR involved initial denaturation at 94 °C for 5 min, followed by 35 cycles of denaturation at"
+          },
+          {
+            "value": 94,
+            "context": "n at 94 °C for 5 min, followed by 35 cycles of denaturation at 94 °C for 1 min, primer annealing at 55-65°C for 1 min an"
+          },
+          {
+            "value": 72,
+            "context": "primer annealing at 55-65°C for 1 min and primer extension at 72°C for 2 min. After 35 cycles a final extension at 72°C "
+          },
+          {
+            "value": 72,
+            "context": "ension at 72°C for 2 min. After 35 cycles a final extension at 72°C for 7 min was performed. The amplified PCR products "
+          }
+        ]
+      },
+      "gate_results": {
+        "gate1_naming": {
+          "pass": true,
+          "found": [
+            "aus",
+            "basmati",
+            "indica",
+            "ir28",
+            "ir29",
+            "nona bokra",
+            "pokkali"
+          ],
+          "matched": [
+            "aus",
+            "basmati",
+            "indica",
+            "ir28",
+            "ir29",
+            "nona bokra",
+            "pokkali"
+          ],
+          "unmatched": []
+        },
+        "gate2_value": {
+          "pass": true,
+          "paper_type": "QTL_Genetics",
+          "valid_temps": [
+            65,
+            72,
+            94
+          ],
+          "invalid_temps": [
+            {
+              "value": 55,
+              "ctx": "seeds were harvested 25-30 days after crossing and dried at "
+            },
+            {
+              "value": 90,
+              "ctx": "ml or 15 ml of 100 mM glacial acetic acid, respectively at 9"
+            },
+            {
+              "value": 55,
+              "ctx": "1 seeds were harvested 25-30 days after crossing and dried a"
+            },
+            {
+              "value": 90,
+              "ctx": "30 ml or 15 ml of 100 mM glacial acetic acid, respectively a"
+            }
+          ],
+          "skipped": 0,
+          "criterion": ">=1 valid temperature for paper type: QTL_Genetics"
+        },
+        "gate3_completeness": {
+          "pass": true,
+          "required_for_type": [
+            "varieties"
+          ],
+          "present_fields": [
+            "varieties"
+          ],
+          "missing_fields": [],
+          "criterion": "Required fields for QTL_Genetics: ['varieties']"
+        }
+      },
+      "verdict": "VERIFIED",
+      "passed_gates": 3
+    },
+    {
+      "paper": "Antioxidant metabolites from riparian fungal endophytes improve the tolerance of rice seedlings to flooding",
+      "file": "10.1007_s00049-021-00351-7.xml",
+      "word_count": 5828,
+      "paper_type": "Physiology",
+      "type_scores": {
+        "Physiology": 1.5442690459849004,
+        "QTL_Genetics": 0.5147563486616336,
+        "Molecular_Biology": 0.8579272477693892,
+        "Agronomy": 0.5147563486616336
+      },
+      "fields": {
+        "varieties": [
+          "Nipponbare",
+          "aus",
+          "indica"
+        ],
+        "stresses": [
+          "drought",
+          "salt",
+          "submergence"
+        ],
+        "phenotypes": [
+          "biomass",
+          "cat",
+          "catalase",
+          "chlorophyll",
+          "hydrogen peroxide",
+          "k+",
+          "malondialdehyde",
+          "mda",
+          "na+",
+          "peroxidase",
+          "pod",
+          "sod",
+          "superoxide dismutase",
+          "survival rate"
+        ],
+        "fold_change_range": [
+          0.0,
+          250.0
+        ],
+        "temperatures": [
+          {
+            "value": 94,
+            "context": "HHitech, Shanghai, China), under these reaction conditions: 94 °C for 5 min; 33 cycles at 94 °C for 1 min, 55 °C for 30 "
+          },
+          {
+            "value": 94,
+            "context": "er these reaction conditions: 94 °C for 5 min; 33 cycles at 94 °C for 1 min, 55 °C for 30 s, and 72 °C for 1.5 min, with"
+          },
+          {
+            "value": 55,
+            "context": "conditions: 94 °C for 5 min; 33 cycles at 94 °C for 1 min, 55 °C for 30 s, and 72 °C for 1.5 min, with a final extension"
+          },
+          {
+            "value": 72,
+            "context": "or 5 min; 33 cycles at 94 °C for 1 min, 55 °C for 30 s, and 72 °C for 1.5 min, with a final extension at 72 °C for 10 mi"
+          },
+          {
+            "value": 72,
+            "context": "for 30 s, and 72 °C for 1.5 min, with a final extension at 72 °C for 10 min. Sequences were then reassembled using the D"
+          },
+          {
+            "value": 30,
+            "context": "al soil, and then grown for 8 days in a light incubator (at 30 °C, under a 16-h/8-h light/dark photoperiod, with 75% rel"
+          },
+          {
+            "value": 28,
+            "context": "haking flask after 5 days incubation on PDA solid medium at 28 °C, and then cultured for 10 days with shaking at 140 rpm"
+          },
+          {
+            "value": 40,
+            "context": "e were, respectively, combined and distilled in a vacuum at 40 °C, to harvest the crude extracts (6.24 g) for their bioa"
+          },
+          {
+            "value": 94,
+            "context": "under these reaction conditions: 94 °C for 5 min; 33 cycles at 94 °C for 1 min, 55 °C for 30 s, and 72 °C for 1.5 min, w"
+          },
+          {
+            "value": 72,
+            "context": "°C for 30 s, and 72 °C for 1.5 min, with a final extension at 72 °C for 10 min. Sequences were then reassembled using th"
+          },
+          {
+            "value": 30,
+            "context": "local soil, and then grown for 8 days in a light incubator (at 30 °C, under a 16-h/8-h light/dark photoperiod, with 75% "
+          },
+          {
+            "value": 28,
+            "context": "a shaking flask after 5 days incubation on PDA solid medium at 28 °C, and then cultured for 10 days with shaking at 140 "
+          },
+          {
+            "value": 40,
+            "context": "hase were, respectively, combined and distilled in a vacuum at 40 °C, to harvest the crude extracts (6.24 g) for their b"
+          }
+        ]
+      },
+      "gate_results": {
+        "gate1_naming": {
+          "pass": true,
+          "found": [
+            "aus",
+            "indica",
+            "nipponbare"
+          ],
+          "matched": [
+            "aus",
+            "indica",
+            "nipponbare"
+          ],
+          "unmatched": []
+        },
+        "gate2_value": {
+          "pass": true,
+          "paper_type": "Physiology",
+          "valid_temps": [
+            28,
+            30,
+            40
+          ],
+          "invalid_temps": [
+            {
+              "value": 94,
+              "ctx": "HHitech, Shanghai, China), under these reaction conditions: "
+            },
+            {
+              "value": 94,
+              "ctx": "er these reaction conditions: 94 °C for 5 min; 33 cycles at "
+            },
+            {
+              "value": 55,
+              "ctx": "conditions: 94 °C for 5 min; 33 cycles at 94 °C for 1 min, 5"
+            },
+            {
+              "value": 72,
+              "ctx": "or 5 min; 33 cycles at 94 °C for 1 min, 55 °C for 30 s, and "
+            },
+            {
+              "value": 72,
+              "ctx": "for 30 s, and 72 °C for 1.5 min, with a final extension at 7"
+            }
+          ],
+          "skipped": 0,
+          "criterion": ">=1 valid temperature for paper type: Physiology"
+        },
+        "gate3_completeness": {
+          "pass": true,
+          "required_for_type": [
+            "varieties",
+            "stresses",
+            "phenotypes"
+          ],
+          "present_fields": [
+            "varieties",
+            "stresses",
+            "phenotypes"
+          ],
+          "missing_fields": [],
+          "criterion": "Required fields for Physiology: ['varieties', 'stresses', 'phenotypes']"
+        }
+      },
+      "verdict": "VERIFIED",
+      "passed_gates": 3
+    },
+    {
+      "paper": "",
+      "file": "10.1007_s00122-001-0779-y.xml",
+      "word_count": 4168,
+      "paper_type": "QTL_Genetics",
+      "type_scores": {
+        "Physiology": 0.0,
+        "QTL_Genetics": 20.87332053742802,
+        "Molecular_Biology": 0.0,
+        "Agronomy": 0.4798464491362764
+      },
+      "fields": {
+        "varieties": [
+          "Kasalath",
+          "Koshihikari",
+          "Moroberekan",
+          "aus",
+          "indica",
+          "japonica"
+        ],
+        "stresses": [
+          "cold"
+        ],
+        "phenotypes": [
+          "cat",
+          "heading date",
+          "k+",
+          "na+"
+        ],
+        "ssr_markers": [
+          "RM209"
+        ],
+        "temperatures": [
+          {
+            "value": 20,
+            "context": "blotted filters were washed with 2×SSC, dried and baked at 120°C for 20 min. The 558 cDNA clones for Southern-blot hybri"
+          },
+          {
+            "value": 94,
+            "context": "the reaction mixture was used. The PCR program was 5 min at 94°C, 35 cycles of 1 min at 94°C, 1 min at 55°C, 2 min at 72"
+          },
+          {
+            "value": 94,
+            "context": "d. The PCR program was 5 min at 94°C, 35 cycles of 1 min at 94°C, 1 min at 55°C, 2 min at 72°C, and 5 min at 72°C for fi"
+          },
+          {
+            "value": 55,
+            "context": "ram was 5 min at 94°C, 35 cycles of 1 min at 94°C, 1 min at 55°C, 2 min at 72°C, and 5 min at 72°C for final extension. "
+          },
+          {
+            "value": 72,
+            "context": "t 94°C, 35 cycles of 1 min at 94°C, 1 min at 55°C, 2 min at 72°C, and 5 min at 72°C for final extension. PCR products we"
+          },
+          {
+            "value": 72,
+            "context": "f 1 min at 94°C, 1 min at 55°C, 2 min at 72°C, and 5 min at 72°C for final extension. PCR products were separated on 2.5"
+          },
+          {
+            "value": 94,
+            "context": "of the reaction mixture was used. The PCR program was 5 min at 94°C, 35 cycles of 1 min at 94°C, 1 min at 55°C, 2 min at"
+          },
+          {
+            "value": 94,
+            "context": "used. The PCR program was 5 min at 94°C, 35 cycles of 1 min at 94°C, 1 min at 55°C, 2 min at 72°C, and 5 min at 72°C for"
+          },
+          {
+            "value": 55,
+            "context": "rogram was 5 min at 94°C, 35 cycles of 1 min at 94°C, 1 min at 55°C, 2 min at 72°C, and 5 min at 72°C for final extensio"
+          },
+          {
+            "value": 72,
+            "context": "n at 94°C, 35 cycles of 1 min at 94°C, 1 min at 55°C, 2 min at 72°C, and 5 min at 72°C for final extension. PCR products"
+          },
+          {
+            "value": 72,
+            "context": "s of 1 min at 94°C, 1 min at 55°C, 2 min at 72°C, and 5 min at 72°C for final extension. PCR products were separated on "
+          }
+        ]
+      },
+      "gate_results": {
+        "gate1_naming": {
+          "pass": true,
+          "found": [
+            "aus",
+            "indica",
+            "japonica",
+            "kasalath",
+            "koshihikari",
+            "moroberekan"
+          ],
+          "matched": [
+            "aus",
+            "indica",
+            "japonica",
+            "kasalath",
+            "koshihikari",
+            "moroberekan"
+          ],
+          "unmatched": []
+        },
+        "gate2_value": {
+          "pass": true,
+          "paper_type": "QTL_Genetics",
+          "valid_temps": [
+            20,
+            55,
+            72,
+            94
+          ],
+          "invalid_temps": [
+            {
+              "value": 55,
+              "ctx": "rogram was 5 min at 94°C, 35 cycles of 1 min at 94°C, 1 min "
+            }
+          ],
+          "skipped": 0,
+          "criterion": ">=1 valid temperature for paper type: QTL_Genetics"
+        },
+        "gate3_completeness": {
+          "pass": true,
+          "required_for_type": [
+            "varieties"
+          ],
+          "present_fields": [
+            "varieties"
+          ],
+          "missing_fields": [],
+          "criterion": "Required fields for QTL_Genetics: ['varieties']"
+        }
+      },
+      "verdict": "VERIFIED",
+      "passed_gates": 3
+    },
+    {
+      "paper": "",
+      "file": "10.1007_s00122-001-0813-0.xml",
+      "word_count": 4494,
+      "paper_type": "QTL_Genetics",
+      "type_scores": {
+        "Physiology": 0.4450378282153983,
+        "QTL_Genetics": 12.461059190031152,
+        "Molecular_Biology": 1.1125945705384956,
+        "Agronomy": 0.22251891410769914
+      },
+      "fields": {
+        "varieties": [
+          "Aus",
+          "Kasalath",
+          "Nipponbare",
+          "aus",
+          "indica",
+          "japonica"
+        ],
+        "phenotypes": [
+          "cat",
+          "heading date",
+          "k+",
+          "na+",
+          "plant height"
+        ],
+        "temperatures": [
+          {
+            "value": 28,
+            "context": ") photoperiod (light intensity: 700 µmol photon/m 2 /s), at 28 °C for 12 h, 24 °C for 12 h. Progeny were also tested und"
+          },
+          {
+            "value": 24,
+            "context": "ight intensity: 700 µmol photon/m 2 /s), at 28 °C for 12 h, 24 °C for 12 h. Progeny were also tested under NF conditions"
+          },
+          {
+            "value": 3,
+            "context": "he rice cultivation season were as follows: 12:56 h and  14.3 °C in April;  14:04 h and 18.7 °C in May;  14:37 h and 19."
+          },
+          {
+            "value": 7,
+            "context": "as follows: 12:56 h and  14.3 °C in April;  14:04 h and 18.7 °C in May;  14:37 h and 19.8 °C in June;  14:17 h and 23.5 "
+          },
+          {
+            "value": 8,
+            "context": "3 °C in April;  14:04 h and 18.7 °C in May;  14:37 h and 19.8 °C in June;  14:17 h and 23.5 °C in July;  13:26 h and 25."
+          },
+          {
+            "value": 5,
+            "context": ".7 °C in May;  14:37 h and 19.8 °C in June;  14:17 h and 23.5 °C in July;  13:26 h and 25. 2 °C in August. Twenty self-p"
+          },
+          {
+            "value": 2,
+            "context": "°C in June;  14:17 h and 23.5 °C in July;  13:26 h and 25. 2 °C in August. Twenty self-pollinated progeny of each plant "
+          },
+          {
+            "value": 28,
+            "context": "ark) photoperiod (light intensity: 700 µmol photon/m 2 /s), at 28 °C for 12 h, 24 °C for 12 h. Progeny were also tested "
+          }
+        ]
+      },
+      "gate_results": {
+        "gate1_naming": {
+          "pass": true,
+          "found": [
+            "aus",
+            "indica",
+            "japonica",
+            "kasalath",
+            "nipponbare"
+          ],
+          "matched": [
+            "aus",
+            "indica",
+            "japonica",
+            "kasalath",
+            "nipponbare"
+          ],
+          "unmatched": []
+        },
+        "gate2_value": {
+          "pass": true,
+          "paper_type": "QTL_Genetics",
+          "valid_temps": [
+            2,
+            3,
+            5,
+            7,
+            8,
+            24,
+            28
+          ],
+          "invalid_temps": [],
+          "skipped": 0,
+          "criterion": ">=1 valid temperature for paper type: QTL_Genetics"
+        },
+        "gate3_completeness": {
+          "pass": true,
+          "required_for_type": [
+            "varieties"
+          ],
+          "present_fields": [
+            "varieties"
+          ],
+          "missing_fields": [],
+          "criterion": "Required fields for QTL_Genetics: ['varieties']"
+        }
+      },
+      "verdict": "VERIFIED",
+      "passed_gates": 3
+    }
+  ]
+}

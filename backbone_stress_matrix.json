@@ -1,0 +1,173 @@
+{
+  "scanned": 1001,
+  "matched": 403,
+  "matrix": {
+    "Nipponbare": {
+      "drought": 91,
+      "heat": 73,
+      "salt": 92,
+      "heavy_metal": 100,
+      "cold": 66,
+      "submergence": 40,
+      "disease": 120
+    },
+    "IR64": {
+      "drought": 95,
+      "submergence": 57,
+      "disease": 85,
+      "salt": 72,
+      "heavy_metal": 75,
+      "cold": 60,
+      "heat": 59
+    },
+    "Kasalath": {
+      "drought": 34,
+      "heat": 25,
+      "submergence": 21,
+      "disease": 46,
+      "salt": 38,
+      "heavy_metal": 40,
+      "cold": 25
+    },
+    "AZUCENA": {
+      "drought": 44,
+      "heat": 23,
+      "submergence": 22,
+      "disease": 37,
+      "salt": 28,
+      "heavy_metal": 25,
+      "cold": 20
+    },
+    "Koshihikari": {
+      "heavy_metal": 34,
+      "heat": 23,
+      "disease": 33,
+      "drought": 23,
+      "submergence": 18,
+      "salt": 35,
+      "cold": 29
+    },
+    "9311": {
+      "drought": 30,
+      "heat": 15,
+      "submergence": 13,
+      "salt": 26,
+      "heavy_metal": 37,
+      "disease": 50,
+      "cold": 21
+    },
+    "MH63": {
+      "drought": 25,
+      "heat": 17,
+      "submergence": 17,
+      "disease": 37,
+      "salt": 27,
+      "heavy_metal": 33,
+      "cold": 19
+    },
+    "ZS97": {
+      "drought": 28,
+      "heat": 18,
+      "submergence": 11,
+      "disease": 26,
+      "salt": 20,
+      "heavy_metal": 29,
+      "cold": 11
+    },
+    "Teqing": {
+      "drought": 25,
+      "heat": 15,
+      "submergence": 15,
+      "disease": 22,
+      "salt": 22,
+      "heavy_metal": 17,
+      "cold": 14
+    },
+    "Lemont": {
+      "drought": 19,
+      "heat": 14,
+      "submergence": 12,
+      "disease": 22,
+      "salt": 17,
+      "heavy_metal": 15,
+      "cold": 11
+    },
+    "N22": {
+      "drought": 18,
+      "heat": 16,
+      "submergence": 13,
+      "salt": 17,
+      "cold": 14,
+      "heavy_metal": 12,
+      "disease": 10
+    },
+    "NONA_BOKRA": {
+      "drought": 18,
+      "heat": 11,
+      "submergence": 11,
+      "disease": 10,
+      "salt": 21,
+      "cold": 12,
+      "heavy_metal": 9
+    },
+    "LIMA": {
+      "drought": 11,
+      "heat": 9,
+      "submergence": 10,
+      "disease": 7,
+      "salt": 9,
+      "heavy_metal": 9,
+      "cold": 7
+    },
+    "ZH11": {
+      "drought": 9,
+      "heat": 2,
+      "salt": 9,
+      "heavy_metal": 6,
+      "cold": 5,
+      "disease": 4,
+      "submergence": 2
+    },
+    "NJ": {
+      "drought": 6,
+      "heat": 5,
+      "submergence": 1,
+      "disease": 5,
+      "salt": 3,
+      "heavy_metal": 3,
+      "cold": 2
+    },
+    "Fujisaka5": {
+      "cold": 2,
+      "drought": 1,
+      "submergence": 1,
+      "disease": 2,
+      "salt": 1,
+      "heavy_metal": 2
+    },
+    "KYG": {
+      "drought": 1,
+      "heat": 1,
+      "submergence": 1,
+      "disease": 1,
+      "salt": 1,
+      "heavy_metal": 1
+    },
+    "CMeo": {
+      "drought": 1,
+      "heat": 1,
+      "submergence": 1,
+      "disease": 1,
+      "salt": 1,
+      "heavy_metal": 1
+    },
+    "ARC": {
+      "drought": 1,
+      "heat": 1,
+      "submergence": 1,
+      "disease": 1,
+      "salt": 1,
+      "heavy_metal": 1
+    }
+  }
+}
